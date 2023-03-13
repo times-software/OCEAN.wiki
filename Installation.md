@@ -1,9 +1,10 @@
 # Required and Recommended Pre-requisites
 
 ## Fortran compiler and MPI
+A reasonably recent fortran compiler and MPI installation are required. 
 
 ## BLAS
-The Basic Linear Algebra Subroutines are required for OCEAN. The reference code is available from [netlib](https://netlib.org/blas/), but several open-source and vendor-specific packages are available as well, such as 
+The Basic Linear Algebra Subroutines are required for OCEAN. The reference code is available from [netlib](https://netlib.org/blas/), but several open-source and vendor-specific packages are available as well. 
 
 ## FFTW
 While not required, FFTW3 is highly recommended and quite easy to install. If you can't find a precompiled version in your package manager of choice look to [their website](http://www.fftw.org). The OCEAN Makefile.arch will need paths to both the library and include files. 
